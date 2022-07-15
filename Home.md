@@ -1,1 +1,3 @@
 Unused.
+
+![Picture][meeting.jpg]
