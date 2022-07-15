@@ -1,3 +1,3 @@
 Unused.
 
-![Picture][meeting.jpg]
+![Picture](meeting.jpg)
